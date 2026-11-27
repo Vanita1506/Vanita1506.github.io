@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vanita Kathiriya provides backend engineering, AI evaluation (RLHF and rubrics), and cloud consulting services from India.">
+  <meta name="theme-color" content="#08111f">
+  <meta property="og:title" content="Vanita Kathiriya | Software Engineering &amp; IT Consulting">
+  <meta property="og:description" content="Backend systems, RLHF and rubric-based AI evaluation, and cloud infrastructure for remote teams.">
+  <title>Vanita Kathiriya | Software Engineering &amp; IT Consulting</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1f3a'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='%232dd4bf'%3EVK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+  <style>
+    :root {
+      color-scheme: dark;
+      --navy: #08111f; --navy-2: #153a66; --on-navy: #e8eef7; --on-navy-muted: #b6c3d6;
+      --teal: #2dd4bf; --teal-d: #2dd4bf; --amber: #fbbf24;
+      --bg: #0a1424; --surface: #12213a; --surface-2: #0e1b30; --ink: #eaf0f9; --muted: #a9b8cf; --line: #24364f; --chip: #2dd4bf1f; --chip-ink: #8cf0e1;
+      --font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.65 var(--font); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    a:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: .3rem; }
+    [hidden] { display: none !important; }
+    h1, h2, h3, p, ul, ol, dl { margin: 0; }
+    h1, h2, h3 { line-height: 1.15; letter-spacing: -.02em; }
+    ul { padding: 0; list-style: none; }
+    .wrap { width: min(68rem, calc(100% - 3rem)); margin-inline: auto; }
+
+    .skip { position: fixed; top: .75rem; left: .75rem; z-index: 10; }
+    .skip:not(:focus) { transform: translateY(-200%); }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.8rem; padding: .5rem 1.3rem; border: 1.5px solid transparent; border-radius: .6rem; font-weight: 700; font-size: .95rem; text-decoration: none; transition: background .15s, border-color .15s; }
+    .button.primary { background: var(--teal); color: var(--navy); }
+    .button.primary:hover { background: #5eead4; }
+    .button.ghost { border-color: #4a6283; color: #fff; }
+    .button.ghost:hover { border-color: #fff; }
+    .button.small { min-height: 2.3rem; padding: .3rem 1rem; font-size: .875rem; }
+
+    header { position: sticky; top: 0; z-index: 5; background: rgb(8 17 31 / .94); backdrop-filter: blur(10px); color: #fff; border-bottom: 1px solid var(--line); }
+    .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem 1.5rem; padding-block: .7rem; }
+    .brand { display: inline-flex; align-items: center; gap: .6rem; font-weight: 800; letter-spacing: -.02em; text-decoration: none; }
+    .mark { display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: .55rem; background: linear-gradient(135deg, var(--teal), #38bdf8); color: var(--navy); font-size: .8rem; font-weight: 800; letter-spacing: 0; }
+    .bar-right { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1.5rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .2rem 1.3rem; }
+    nav a { color: var(--on-navy-muted); font-size: .9rem; font-weight: 500; text-decoration: none; padding-block: .25rem; }
+    nav a:hover { color: #fff; }
+
+    /* Hero */
+    .hero { background: radial-gradient(60rem 28rem at 85% -10%, #1d4b7a88, transparent 70%), var(--navy); color: var(--on-navy); padding-block: clamp(2.75rem, 7vw, 5rem); }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 3.5rem); align-items: center; }
+    .availability { display: inline-flex; align-items: center; gap: .55rem; margin-bottom: 1.1rem; padding: .3rem .85rem; border-radius: 2rem; background: #ffffff14; font-size: .875rem; font-weight: 600; }
+    .availability::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; background: var(--teal); }
+    h1 { color: #fff; font-size: clamp(2.1rem, 4.8vw, 3.5rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.07; text-wrap: balance; }
+    .lead { max-width: 37rem; margin: 1.2rem 0 1.6rem; color: var(--on-navy-muted); font-size: 1.05rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+    .facts { display: flex; flex-wrap: wrap; gap: .3rem 1.75rem; margin-top: 1.75rem; color: var(--on-navy-muted); font-size: .9rem; }
+    .facts b { color: #fff; font-weight: 700; }
+
+    .review { border-radius: .9rem; background: #07152a; border: 1px solid #234468; font: .84rem/1.7 var(--mono); color: #dbe6f5; overflow: hidden; box-shadow: 0 1.5rem 3rem -1.25rem #000a; }
+    .review-head { display: flex; justify-content: space-between; gap: 1rem; padding: .65rem 1.1rem; border-bottom: 1px solid #234468; color: #8ea4c4; font-size: .75rem; }
+    .review ol { list-style: none; padding: 1rem 1.1rem 1.15rem; }
+    .review li { display: flex; gap: .65rem; opacity: 0; animation: reveal .3s ease forwards; animation-delay: calc(var(--i) * .4s + .3s); }
+    .review li > :first-child { flex: none; color: var(--teal); }
+    .review .no > :first-child { color: var(--amber); }
+    .review .dim, .review .dim > :first-child { color: #8ea4c4; }
+    .review .total { margin-top: .5rem; padding-top: .5rem; border-top: 1px dashed #234468; color: #fff; font-weight: 500; }
+    @keyframes reveal { from { opacity: 0; transform: translateY(.3rem); } to { opacity: 1; transform: none; } }
+
+    /* Sections */
+    .section { padding-block: clamp(2.5rem, 5.5vw, 4rem); }
+    .section.white { background: var(--surface-2); border-block: 1px solid var(--line); }
+    .head { margin-bottom: 1.75rem; }
+    h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 800; }
+    .head p { margin-top: .45rem; max-width: 40rem; color: var(--muted); }
+    h3 { font-size: 1.1rem; font-weight: 700; }
+
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: .85rem; padding: 1.4rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+    .card.service { border-top: 3px solid var(--teal-d); }
+    .service p { margin: .4rem 0 .8rem; color: var(--muted); font-size: .95rem; }
+    .checks li { position: relative; padding-left: 1.5rem; color: var(--ink); font-size: .95rem; }
+    .checks li + li { margin-top: .4rem; }
+    .checks li::before { content: "✓"; position: absolute; left: 0; color: var(--teal-d); font-weight: 800; }
+
+    .feature { margin-bottom: 1rem; padding: clamp(1.4rem, 3.5vw, 2rem); border: 1px solid #2dd4bf44; border-radius: 1rem; background: linear-gradient(135deg, #0f4a5a, #153a66); color: var(--on-navy); }
+    .feature h3 { color: #fff; font-size: 1.4rem; }
+    .feature > p { max-width: 42rem; margin: .5rem 0 1.1rem; color: var(--on-navy-muted); }
+    .feature .pills { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: 1.2rem; }
+    .pills li { padding: .2rem .75rem; border-radius: 2rem; background: #2dd4bf24; color: #8cf0e1; font-size: .85rem; font-weight: 600; }
+    .feature .checks { columns: 2 17rem; column-gap: 2rem; }
+    .feature .checks li { color: var(--on-navy); break-inside: avoid; }
+    .feature .checks li::before { color: var(--teal); }
+
+    .jobs { display: grid; gap: 1rem; }
+    .job { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: .3rem 1.5rem; background: var(--surface); border: 1px solid var(--line); border-radius: .85rem; padding: 1.4rem; }
+    .date { color: var(--teal-d); font-weight: 700; font-size: .9rem; padding-top: .15rem; }
+    .org { margin: .2rem 0 .75rem; color: var(--muted); font-size: .9rem; }
+    .job .checks li { color: var(--muted); }
+
+    .skills { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .stack .card h3 { margin-bottom: .8rem; font-size: 1rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+    .tags li { padding: .2rem .65rem; border-radius: .4rem; background: var(--chip); color: var(--chip-ink); font-size: .875rem; font-weight: 500; }
+
+    .steps { counter-reset: s; }
+    .step { counter-increment: s; padding: 1.1rem 1.25rem; border-left: 3px solid var(--teal-d); background: var(--surface); border-radius: 0 .6rem .6rem 0; }
+    .step h3::before { content: counter(s) ". "; color: var(--teal-d); }
+    .step p { margin-top: .3rem; color: var(--muted); font-size: .92rem; }
+
+    .contact { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 1.75rem; align-items: center; padding: clamp(1.5rem, 5vw, 2.75rem); border-radius: 1rem; background: linear-gradient(135deg, #0f4a5a, #153a66); color: #fff; }
+    .contact h2 { margin-bottom: .6rem; color: #fff; }
+    .contact p { color: var(--on-navy-muted); max-width: 32rem; }
+    .contact .billing { margin-top: .75rem; color: var(--teal); font-size: .9rem; font-weight: 600; }
+    .contact-links { display: grid; gap: .6rem; }
+    .contact-links a { display: block; padding: .8rem 1.1rem; border: 1px solid #3a557b; border-radius: .6rem; background: #ffffff0d; color: #fff; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+    .contact-links a:hover { border-color: var(--teal); background: #ffffff1a; }
+    .contact:has(.contact-links[hidden]) .contact-summary { grid-column: 1 / -1; }
+
+    footer { padding-block: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1.5rem; }
+
+    @media (max-width: 860px) { .hero-grid, .contact { grid-template-columns: 1fr; } .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 620px) {
+      .wrap { width: calc(100% - 2rem); }
+      .job, .skills { grid-template-columns: 1fr; }
+      html { scroll-padding-top: 6.5rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .review li { opacity: 1; animation: none; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="button primary skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true">VK</span>Vanita Kathiriya</a>
+      <div class="bar-right">
+        <nav aria-label="Main navigation">
+          <a href="#services">Services</a>
+          <a href="#experience">Experience</a>
+          <a href="#stack">Tech stack</a>
+          <a href="#process">Process</a>
+        </nav>
+        <a class="button primary small" href="#contact">Contact me</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="intro">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="availability">Available for remote work</p>
+          <h1 id="intro">Software engineer building reliable backends and high-quality AI training data</h1>
+          <p class="lead">I’m Vanita Kathiriya, an independent engineer and IT consultant based in India with 5+ years of experience. I help clients in the US and around the world build backends with Node.js, NestJS, Go, and Python, deploy them on reliable cloud infrastructure, and create RLHF, rubric, and evaluation data for AI coding systems.</p>
+          <div class="actions">
+            <a class="button primary" href="#contact">Discuss a project</a>
+            <a class="button ghost" href="#services">Explore services</a>
+          </div>
+          <p class="facts"><span><b>5+ years</b> experience</span><span><b>100% remote</b> delivery</span><span><b>USD</b> invoicing</span></p>
+        </div>
+
+        <div class="review" role="img" aria-label="Example rubric review of an AI coding response: three criteria met, one missed edge case, score 8 out of 10">
+          <div class="review-head"><span>rubric review</span><span>example</span></div>
+          <ol aria-hidden="true">
+            <li class="dim" style="--i:0"><span>#</span><span>Response A vs Response B</span></li>
+            <li style="--i:1"><span>✓</span><span>follows every instruction</span></li>
+            <li style="--i:2"><span>✓</span><span>code runs, tests pass</span></li>
+            <li style="--i:3"><span>✓</span><span>explains trade-offs clearly</span></li>
+            <li class="no" style="--i:4"><span>✗</span><span>misses an empty-input edge case</span></li>
+            <li class="total" style="--i:5"><span>→</span><span>score 8/10 · prefer A</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Review the services against your current offerings. -->
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="services-title">Services</h2>
+          <p>Backend engineering, AI training and evaluation, and infrastructure for remote teams.</p>
+        </div>
+
+        <article class="feature">
+          <h3>AI training, RLHF &amp; evaluation</h3>
+          <p>Realistic coding tasks, human feedback, and scoring that labs use to train and benchmark coding models.</p>
+          <ul class="pills" aria-label="Focus areas"><li>RLHF</li><li>Rubric design</li><li>Preference ranking</li><li>Agentic coding tasks</li></ul>
+          <ul class="checks">
+            <li>RLHF: compare and rank model responses with written reasoning</li>
+            <li>Rubrics: clear, checkable criteria for scoring model output</li>
+            <li>Repeatable Docker environments for coding tasks</li>
+            <li>Reference solutions, private tests, and automatic graders</li>
+            <li>Benchmark and evaluation sets for coding models</li>
+            <li>Revisions based on reviewer feedback and quality checks</li>
+          </ul>
+        </article>
+
+        <div class="grid">
+          <article class="card service">
+            <h3>Backend engineering</h3>
+            <p>Production services built with Node.js, NestJS, Express, and Go.</p>
+            <ul class="checks">
+              <li>REST and GraphQL endpoints backed by PostgreSQL, MongoDB, or Redis</li>
+              <li>Sign-in, payments, and external integrations</li>
+              <li>Tests, documentation, and handoff</li>
+            </ul>
+          </article>
+          <article class="card service">
+            <h3>Automation &amp; data pipelines</h3>
+            <p>Python and shell tooling that removes repetitive work.</p>
+            <ul class="checks">
+              <li>Workflow automation and scheduled jobs</li>
+              <li>Data processing and cleanup pipelines</li>
+              <li>Internal tools for small teams</li>
+            </ul>
+          </article>
+          <article class="card service">
+            <h3>IT consulting &amp; DevOps</h3>
+            <p>Linux infrastructure and cloud deployments for small teams.</p>
+            <ul class="checks">
+              <li>AWS and VPS provisioning, monitoring, and backups</li>
+              <li>Container deployments and CI with GitHub Actions</li>
+              <li>Engineering reviews and developer tools</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERSONALIZE: Verify the roles, dates, organizations, and work highlights before publishing. -->
+    <section id="experience" class="section white" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="experience-title">Experience</h2>
+          <p>Freelance engineering since 2020, with AI training and evaluation work since 2023.</p>
+        </div>
+        <div class="jobs">
+          <article class="job">
+            <p class="date">2023–Present</p>
+            <div>
+              <h3>AI training and evaluation contributor</h3>
+              <p class="org">Freelance, remote, for a US AI research platform</p>
+              <ul class="checks">
+                <li>Write realistic coding assignments for evaluating and training AI agents.</li>
+                <li>Rank and compare model responses for RLHF and score them against rubrics.</li>
+                <li>Package solutions, test suites, and graders in Docker.</li>
+                <li>Cover backend defects, data pipelines, systems programming, and infrastructure.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <p class="date">2020–Present</p>
+            <div>
+              <h3>Freelance software engineer and IT consultant</h3>
+              <p class="org">Self-employed in India, remote work with international clients</p>
+              <ul class="checks">
+                <li>Build Node.js, NestJS, and Go APIs for startups and small businesses.</li>
+                <li>Automate workflows, data processing, and internal tools with Python and shell scripts.</li>
+                <li>Maintain Linux, cloud deployments, containers, and CI/CD.</li>
+                <li>Handle scoping, estimates, delivery, documentation, and ongoing support.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERSONALIZE: List the tools you actually use. Rename the categories to suit your work. -->
+    <section id="stack" class="section stack" aria-labelledby="stack-title">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="stack-title">Skills &amp; technologies</h2>
+          <p>The languages, tools, and methods I use day to day.</p>
+        </div>
+        <div class="grid skills">
+          <article class="card"><h3>Languages</h3><ul class="tags"><li>JavaScript</li><li>TypeScript</li><li>Go</li><li>Python</li><li>Bash</li><li>SQL</li></ul></article>
+          <article class="card"><h3>Backend</h3><ul class="tags"><li>Node.js</li><li>NestJS</li><li>Express</li><li>Gin</li><li>REST</li><li>GraphQL</li><li>WebSockets</li></ul></article>
+          <article class="card"><h3>Data</h3><ul class="tags"><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>Prisma</li><li>TypeORM</li></ul></article>
+          <article class="card"><h3>Cloud &amp; DevOps</h3><ul class="tags"><li>Docker</li><li>Linux</li><li>AWS</li><li>GitHub Actions</li><li>Nginx</li><li>CI/CD</li></ul></article>
+          <article class="card"><h3>AI training &amp; evaluation</h3><ul class="tags"><li>RLHF</li><li>Rubric design</li><li>Preference ranking</li><li>AI evaluation</li><li>LLM benchmarks</li><li>Agentic coding tasks</li></ul></article>
+          <article class="card"><h3>Testing &amp; delivery</h3><ul class="tags"><li>Automated testing</li><li>Jest</li><li>pytest</li><li>Code review</li><li>Documentation</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section white" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="process-title">How we’ll work together</h2>
+          <p>A simple process from first message to handoff.</p>
+        </div>
+        <ol class="grid steps" style="padding:0;list-style:none">
+          <li class="step"><h3>Scope</h3><p>We agree on goals, deliverables, and timeline.</p></li>
+          <li class="step"><h3>Estimate</h3><p>You get a clear estimate before any work starts.</p></li>
+          <li class="step"><h3>Build &amp; test</h3><p>Regular updates, with tests and documentation as I go.</p></li>
+          <li class="step"><h3>Handoff &amp; support</h3><p>Delivery, documentation, and follow-up support.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact">
+          <div class="contact-summary">
+            <h2 id="contact-title">Let’s discuss your project</h2>
+            <p>Share what you’re building, what you need help with, and your target timeline so we can discuss scope and an estimate.</p>
+            <p class="billing">USD invoicing for international clients</p>
+          </div>
+          <div id="contact-links" class="contact-links" hidden>
+            <a id="email-link" hidden>Email</a>
+            <a id="github-link" hidden>GitHub profile</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> Vanita Kathiriya</span>
+      <span>Independent software engineer &amp; IT consultant, India</span>
+    </div>
+  </footer>
+  <script>
+    // EDIT CONTACT DETAILS HERE. Enter your GitHub username and public email inside the quotes.
+    const githubUsername = "Vanita1506";
+    const emailAddress = "vanitakathiriya1506@gmail.com";
+
+    const username = githubUsername.trim();
+    const email = emailAddress.trim();
+
+    if (username) {
+      const githubLink = document.getElementById("github-link");
+      githubLink.href = "https://github.com/" + encodeURIComponent(username);
+      githubLink.textContent = "github.com/" + username;
+      githubLink.hidden = false;
+    }
+    if (email) {
+      const emailLink = document.getElementById("email-link");
+      emailLink.href = "mailto:" + encodeURIComponent(email).replace("%40", "@");
+      emailLink.textContent = email;
+      emailLink.hidden = false;
+    }
+    document.getElementById("contact-links").hidden = !username && !email;
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

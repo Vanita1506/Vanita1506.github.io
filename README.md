@@ -1,1 +1,5 @@
-# Vanita1506.github.io
+# Portfolio
+
+Personal portfolio site for Vanitaben Kathiriya, independent software engineer and IT consultant.
+
+Static single-page site served by GitHub Pages. Edit index.html and push to main to publish.
